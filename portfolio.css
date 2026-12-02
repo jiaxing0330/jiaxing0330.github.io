@@ -89,6 +89,13 @@ html[lang="en"] .alternate-name { font-family: var(--body); }
 .school-strip { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); align-items: start; padding: 1rem 1.2rem; gap: .75rem 1.75rem; border-block: 1px solid var(--line); background: rgb(255 255 255 / 57%); }
 .school-strip p { color: var(--muted); font-size: .92rem; }
 .school-strip details > p { margin-top: .45rem; }
+.awards { margin-top: 1.55rem; }
+.awards h2 { font-size: 1.26rem; letter-spacing: -.025em; line-height: 1.24; margin-bottom: .65rem; }
+.awards-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .64rem; padding: 0; margin: 0; list-style: none; }
+.awards-grid a { display: flex; flex-direction: column; justify-content: space-between; gap: .33rem; height: 100%; padding: .66rem .8rem .69rem; border: 1px solid var(--line); border-left: 3px solid #5c7fc3; border-radius: .35rem; background: var(--white); color: var(--ink); text-decoration: none; }
+.awards-grid a:hover { background: #edf3fd; }
+.award-context { color: var(--muted); font-size: .83rem; line-height: 1.25; }
+.awards-grid strong { font-size: .99rem; line-height: 1.27; }
 summary { display: flex; justify-content: space-between; align-items: center; gap: .7rem; color: var(--accent); cursor: pointer; list-style: none; font-size: .94rem; font-weight: 690; }
 summary::-webkit-details-marker { display: none; }
 summary::after { content: ""; width: .42rem; height: .42rem; flex: none; border-right: 2px solid; border-bottom: 2px solid; transform: rotate(45deg); margin: 0 .22rem .2rem 0; }
@@ -130,6 +137,7 @@ html[lang="zh-CN"] .section-heading h2 { font-family: var(--body); font-weight: 
 .project-body.with-preview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9rem, .48fr); align-items: center; gap: 1rem 2rem; }
 .project-body h3 { margin-top: .31rem; font-size: clamp(1.29rem, 2.65vw, 2rem); line-height: 1.19; letter-spacing: -.039em; }
 .project-meta { color: var(--accent); font-size: .87rem; font-weight: 710; }
+.project-award { display: inline-block; margin-top: .48rem; padding: .19rem .55rem; border: 1px solid #c9d8f0; border-radius: .28rem; background: #eaf1ff; color: #233e75; font-size: .85rem; font-weight: 740; line-height: 1.29; }
 .project-lead { color: var(--muted); margin-top: .47rem; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: .33rem; margin: .7rem 0 0; padding: 0; }
 .tags li { padding: .14rem .52rem; border: 1px solid #dbe4f4; border-radius: .28rem; background: #edf2fa; color: #2d466f; font-size: .815rem; font-weight: 630; line-height: 1.43; }
@@ -227,6 +235,7 @@ html[lang="zh-CN"] .section-heading h2 { font-family: var(--body); font-weight: 
   .hero { grid-template-columns: minmax(0, 1fr); padding-top: 2.4rem; gap: 1.65rem; }
   .hero h1 { font-size: clamp(3.05rem, 10vw, 4.6rem); }
   .school-strip, .experience-grid, .research-grid, .case-content { grid-template-columns: minmax(0, 1fr); }
+  .awards-grid { grid-template-columns: minmax(0, 1fr); gap: .44rem; }
   .school-strip { padding-inline: .6rem; }
   .section { padding-top: 2.85rem; }
   .project { grid-template-columns: minmax(0, 1fr); gap: .38rem; }

@@ -11,8 +11,8 @@
   <link rel="canonical" href="https://jiaxing0330.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://jiaxing0330.github.io/">
   <link rel="alternate" hreflang="en" href="https://jiaxing0330.github.io/en.html">
-  <link rel="stylesheet" href="portfolio.css?v=4">
-  <script src="portfolio.js?v=4" defer></script>
+  <link rel="stylesheet" href="portfolio.css?v=5">
+  <script src="portfolio.js?v=5" defer></script>
   <title>魏佳星 · 经济统计学本科生</title>
 </head>
 <body id="top">
@@ -50,6 +50,22 @@
         <div><strong>优秀学生二等奖学金</strong><p>2023.09–2027.06（预计）</p></div>
         <details><summary>展开核心课程与雅思单项</summary><p>R 软件统计分析、金融计量学、大数据分析统计建模、回归分析、多元统计分析、市场调查</p><ul class="tags" aria-label="雅思 IELTS" role="list"><li>听力 7.5</li><li>阅读 8.0</li><li>写作 6.5</li><li>口语 7.0</li></ul></details>
       </div>
+      <section class="awards" aria-labelledby="awards-title">
+        <h2 id="awards-title">竞赛奖项</h2>
+        <ul class="awards-grid" role="list">
+          <li><a href="#lunar">
+            <span class="award-context">2026 · 美国大学生数学建模竞赛 · 团队</span>
+            <strong>H 奖（Honorable Mention）</strong>
+          </a></li>
+          <li><a href="#traffic">
+            <span class="award-context">2025 · 全国大学生统计建模大赛 · 团队</span>
+            <strong>北京市一等奖（本科生组）</strong>
+          </a></li>
+          <li><a href="#worldquant">
+            <span class="award-context">2025 · WorldQuant Challenge</span>
+            <strong>Gold Level（个人）</strong>
+          </a></li></ul>
+      </section>
     </section>
 
     <section class="section" id="experience" aria-labelledby="experience-title">
@@ -101,8 +117,8 @@
         <div class="project-body with-preview">
           <div class="project-copy">
             <p class="project-meta">2026 MCM/ICM · Problem B</p>
-            <h3 id="title-lunar">月球基地混合物流优化</h3>
-            <p class="project-lead">比较太空电梯、火箭和混合运输，在成本、工期、环境影响和供水可靠性间做取舍。团队获 Honorable Mention。</p>
+            <h3 id="title-lunar">月球基地混合物流优化</h3><p class="project-award">H 奖（Honorable Mention）</p>
+            <p class="project-lead">比较太空电梯、火箭和混合运输，在成本、工期、环境影响和供水可靠性间做取舍。</p>
             <ul class="tags" role="list"><li>多目标优化</li><li>NSGA-II</li><li>Monte Carlo</li><li>CVaR</li></ul>
           </div>
           <a class="project-preview" href="assets/lunar-framework.webp" aria-label="查看原图 · 月球基地混合物流优化" data-caption="竞赛论文原图 · 建设期、维系期与情景分析框架">
@@ -147,12 +163,12 @@
         <div class="project-body">
           <div class="project-copy">
             <p class="project-meta">WorldQuant Challenge · 个人项目</p>
-            <h3 id="title-worldquant">量化因子与分层回测</h3>
-            <p class="project-lead">构造和比较 Alpha 因子，获得 WorldQuant Challenge Gold Level 证书。</p>
+            <h3 id="title-worldquant">量化因子与分层回测</h3><p class="project-award">Gold Level（个人）</p>
+            <p class="project-lead">构造和比较 Alpha 因子，检验不同分组的回测表现。</p>
             <ul class="tags" role="list"><li>Alpha 因子</li><li>Tushare</li><li>IC / IR</li><li>分层回测</li></ul>
-          </div><div class="project-snapshot"><strong>Gold Level</strong><span>WorldQuant Challenge 个人认证</span></div>
+          </div><div class="project-snapshot"><strong>IC / IR</strong><span>单因子检验与分层回测</span></div>
         </div>
-        <details><summary>查看过程与结果</summary><div class="project-detail"><dl><div><dt>要回答的问题</dt><dd>用可复核的统计量判断单因子是否值得进一步研究。</dd></div><div><dt>怎么做</dt><dd>用 Tushare 获取 A 股数据，计算 IC、IR，并按因子值分组回测。尝试用 XGBoost 和 LightGBM 组合特征。</dd></div><div><dt>结果与局限</dt><dd>竞赛证书确认 Gold Level。回测用于筛选候选因子和检查分组表现。</dd></div><div><dt>我的工作</dt><dd>个人参赛，完成因子构造、单因子检验和因子融合尝试。</dd></div></dl></div></details>
+        <details><summary>查看过程与结果</summary><div class="project-detail"><dl><div><dt>要回答的问题</dt><dd>用可复核的统计量判断单因子是否值得进一步研究。</dd></div><div><dt>怎么做</dt><dd>用 Tushare 获取 A 股数据，计算 IC、IR，并按因子值分组回测。尝试用 XGBoost 和 LightGBM 组合特征。</dd></div><div><dt>结果与局限</dt><dd>回测用于筛选候选因子和检查分组表现。</dd></div><div><dt>我的工作</dt><dd>个人参赛，完成因子构造、单因子检验和因子融合尝试。</dd></div></dl></div></details>
       </div>
     </article>
     <article class="project" id="weibo" data-category="personal" aria-labelledby="title-weibo">
@@ -175,8 +191,8 @@
         <div class="project-body with-preview">
           <div class="project-copy">
             <p class="project-meta">全国大学生统计建模大赛</p>
-            <h3 id="title-traffic">Orion 交通流量预测</h3>
-            <p class="project-lead">用多个城市和路网数据检验短期交通流预测模型，团队获北京赛区本科生组一等奖。</p>
+            <h3 id="title-traffic">Orion 交通流量预测</h3><p class="project-award">北京市一等奖（本科生组）</p>
+            <p class="project-lead">用多个城市和路网数据检验短期交通流预测模型。</p>
             <ul class="tags" role="list"><li>时空预测</li><li>动态图注意力</li><li>基线对比</li></ul>
           </div>
           <a class="project-preview" href="assets/traffic-zh.webp" aria-label="查看原图 · Orion 交通流量预测" data-caption="竞赛原图 · Orion 三尺度时空建模流程">
