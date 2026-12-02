@@ -15,8 +15,8 @@ document.querySelectorAll('[data-switcher]').forEach((switcher) => {
 
 const projects = [...document.querySelectorAll('.project')];
 const filters = document.querySelector('.filter-bar');
-const filterButtons = [...filters.querySelectorAll('[data-filter]')];
-const viewButtons = [...filters.querySelectorAll('[data-view]')];
+const filterButtons = [...document.querySelectorAll('.filter-bar [data-filter]')];
+const viewButtons = [...document.querySelectorAll('.filter-bar [data-view]')];
 const projectTimeline = document.querySelector('.project-timeline');
 const count = document.getElementById('project-count');
 const language = document.querySelector('.language');
@@ -46,7 +46,8 @@ function syncLocation() {
   if (project?.matches('.project')) {
     const wasHidden = project.hidden;
     if (wasHidden) filterProjects('all');
-    project.querySelector('details').open = true;
+    const details = project.querySelector('details');
+    if (details) details.open = true;
     if (wasHidden) project.scrollIntoView();
   }
 }
@@ -65,17 +66,20 @@ filterButtons.forEach((button) => {
 viewButtons.forEach((button) => {
   button.addEventListener('click', () => selectView(button.dataset.view));
 });
-filters.hidden = false;
-filterProjects('all');
-selectView('gallery');
+if (filters) {
+  filters.hidden = false;
+  filterProjects('all');
+  selectView('gallery');
+}
 syncLocation();
+updateProgress();
 window.addEventListener('hashchange', syncLocation);
 window.addEventListener('scroll', updateProgress, { passive: true });
 window.addEventListener('resize', updateProgress);
 document.addEventListener('toggle', () => requestAnimationFrame(updateProgress), true);
 
 const figureDialog = document.querySelector('.figure-dialog');
-if (typeof figureDialog.showModal === 'function') {
+if (typeof figureDialog?.showModal === 'function') {
   const imagePane = figureDialog.querySelector('.figure-dialog-image');
   const caption = figureDialog.querySelector('.dialog-caption');
   const source = figureDialog.querySelector('.figure-source');
