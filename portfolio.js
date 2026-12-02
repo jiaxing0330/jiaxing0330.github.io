@@ -16,6 +16,8 @@ document.querySelectorAll('[data-switcher]').forEach((switcher) => {
 const projects = [...document.querySelectorAll('.project')];
 const filters = document.querySelector('.filter-bar');
 const filterButtons = [...filters.querySelectorAll('[data-filter]')];
+const viewButtons = [...filters.querySelectorAll('[data-view]')];
+const projectTimeline = document.querySelector('.project-timeline');
 const count = document.getElementById('project-count');
 const language = document.querySelector('.language');
 const languagePage = language.getAttribute('href');
@@ -49,13 +51,59 @@ function syncLocation() {
   }
 }
 
+function selectView(view) {
+  projectTimeline.dataset.view = view;
+  viewButtons.forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.dataset.view === view));
+  });
+  requestAnimationFrame(updateProgress);
+}
+
 filterButtons.forEach((button) => {
   button.addEventListener('click', () => filterProjects(button.dataset.filter));
 });
+viewButtons.forEach((button) => {
+  button.addEventListener('click', () => selectView(button.dataset.view));
+});
 filters.hidden = false;
 filterProjects('all');
+selectView('gallery');
 syncLocation();
 window.addEventListener('hashchange', syncLocation);
 window.addEventListener('scroll', updateProgress, { passive: true });
 window.addEventListener('resize', updateProgress);
 document.addEventListener('toggle', () => requestAnimationFrame(updateProgress), true);
+
+const figureDialog = document.querySelector('.figure-dialog');
+if (typeof figureDialog.showModal === 'function') {
+  const imagePane = figureDialog.querySelector('.figure-dialog-image');
+  const caption = figureDialog.querySelector('.dialog-caption');
+  const source = figureDialog.querySelector('.figure-source');
+  let opener;
+
+  document.querySelectorAll('.project-preview').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      const preview = link.querySelector('img');
+      const image = new Image();
+      image.src = link.href;
+      image.alt = preview.alt;
+      image.width = preview.width;
+      image.height = preview.height;
+      imagePane.replaceChildren(image);
+      source.href = link.href;
+      caption.textContent = link.dataset.caption;
+      figureDialog.showModal();
+    });
+  });
+
+  figureDialog.addEventListener('click', (event) => {
+    if (event.target === figureDialog) figureDialog.close();
+  });
+  figureDialog.addEventListener('close', () => {
+    imagePane.replaceChildren();
+    opener?.focus({ preventScroll: true });
+  });
+}

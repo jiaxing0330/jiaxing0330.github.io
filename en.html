@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="I’ve reconciled procurement data, compared airline performance, and worked with teammates on traffic forecasts. I like figuring out how a number was made and then testing how much it can tell us.">
-  <meta name="theme-color" content="#f5f4ff">
+  <meta name="description" content="Jiaxing Wei, Economic Statistics undergraduate at Beijing Technology and Business University. Education, internships, and selected work.">
+  <meta name="theme-color" content="#f4f6f9">
   <meta property="og:title" content="Jiaxing Wei · Economic Statistics undergraduate">
-  <meta property="og:description" content="I’ve reconciled procurement data, compared airline performance, and worked with teammates on traffic forecasts. I like figuring out how a number was made and then testing how much it can tell us.">
+  <meta property="og:description" content="Jiaxing Wei, Economic Statistics undergraduate at Beijing Technology and Business University. Education, internships, and selected work.">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://jiaxing0330.github.io/en.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jiaxing0330.github.io/">
   <link rel="alternate" hreflang="en" href="https://jiaxing0330.github.io/en.html">
-  <link rel="stylesheet" href="portfolio.css?v=2">
-  <script src="portfolio.js?v=2" defer></script>
+  <link rel="stylesheet" href="portfolio.css?v=3">
+  <script src="portfolio.js?v=3" defer></script>
   <title>Jiaxing Wei · Economic Statistics undergraduate</title>
 </head>
 <body id="top">
@@ -33,7 +33,7 @@
           <h1 id="name">Jiaxing Wei</h1>
           <p class="alternate-name" lang="zh-CN">魏佳星</p>
           <h2 class="degree">Economic Statistics undergraduate</h2>
-          <p class="hero-intro">I’ve reconciled procurement data, compared airline performance, and worked with teammates on traffic forecasts. I like figuring out how a number was made and then testing how much it can tell us.</p>
+          <ul class="hero-tags tags" aria-label="Skills and methods" role="list"><li>Statistical modeling</li><li>Time series</li><li>Data reconciliation</li><li>Python</li><li>R</li><li>SQL</li><li>Excel</li></ul>
           <p class="availability">Expected graduation June 2027</p>
           <div class="hero-actions"><a class="button primary" href="#experience">Explore my experience</a><a class="button secondary" href="mailto:2301010124@st.btbu.edu.cn">Email me</a></div>
         </div>
@@ -99,6 +99,13 @@
       <p class="position">Corporate banking intern</p>
       <p class="experience-summary">Supported company visits and prepared operating and financial data for credit analysis.</p>
       <details><summary>What I worked on</summary><ul><li>Supported SME site visits and credit review. Processed operating and financial data with Python and prepared inputs for corporate credit analysis.</li></ul></details>
+    </article>
+    <article class="experience-card" id="sinopec">
+      <p class="date">Jul–Aug 2024</p>
+      <h3>Sinopec Petroleum Engineering Construction</h3>
+      <p class="position">Finance intern</p>
+      <p class="experience-summary">Built a receivables tracker and analyzed financial risks across engineering projects.</p>
+      <details><summary>What I worked on</summary><ul><li>Built a tracker for accounts receivable and aging, and helped develop automatic assignment in the receivables management system.</li><li>Built a SQL risk model covering engineering project progress, costs, and settlements, and set up a five-level warning system to inform bidding decisions.</li></ul></details>
     </article></div>
     </section>
 
@@ -106,21 +113,25 @@
       <div class="section-heading"><h2 id="work-title">Projects</h2><p>Most recent first</p></div>
       <div class="filter-bar" hidden>
         <div class="filter-buttons" role="group" aria-label="Filter projects by type"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="coursework" aria-pressed="false">Coursework</button><button type="button" data-filter="competition" aria-pressed="false">Competitions</button><button type="button" data-filter="personal" aria-pressed="false">Personal</button></div>
-        <p id="project-count" class="project-count" aria-live="polite" data-format="Showing {count} of 6"></p>
+        <div class="project-display">
+          <p id="project-count" class="project-count" aria-live="polite" data-format="Showing {count} of 6"></p>
+          <div class="view-buttons" role="group" aria-label="Project layout"><button type="button" data-view="gallery" aria-pressed="true">Gallery</button><button type="button" data-view="timeline" aria-pressed="false">Timeline</button></div>
+        </div>
       </div>
       <div class="project-timeline">
     <article class="project" id="lunar" data-category="competition" aria-labelledby="title-lunar">
       <time class="timeline-date" datetime="2026-02">Feb 2026</time>
       <div class="project-panel">
         <div class="project-body with-preview">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">2026 MCM/ICM · Problem B</p>
             <h3 id="title-lunar">Hybrid logistics for a lunar colony</h3>
             <p class="project-lead">Compared space elevators, rockets, and hybrid transport across cost, time, environmental impact, and water supply. The team earned an Honorable Mention.</p>
             <ul class="tags" role="list"><li>Multi-objective optimization</li><li>NSGA-II</li><li>Monte Carlo</li><li>CVaR</li></ul>
           </div>
-          <a class="project-preview" href="assets/lunar-framework.webp" aria-label="View original figure · Hybrid logistics for a lunar colony">
+          <a class="project-preview" href="assets/lunar-framework.webp" aria-label="View original figure · Hybrid logistics for a lunar colony" data-caption="Original competition figure · Construction, sustaining, and scenario analysis framework">
             <img src="assets/lunar-framework.webp" width="1339" height="653" alt="Lunar logistics workflow from transportation submodels to phase-specific optimization and scenario analysis" loading="lazy" decoding="async">
+            <span class="preview-zoom" aria-hidden="true">Zoom</span>
           </a>
         </div>
         <details>
@@ -133,14 +144,15 @@
       <time class="timeline-date" datetime="2025-12">Dec 2025</time>
       <div class="project-panel">
         <div class="project-body with-preview">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">Excel team coursework</p>
             <h3 id="title-air-china">Air China operating performance</h3>
             <p class="project-lead">Benchmarked Air China, China Eastern and China Southern using financial filings, investor forum sentiment, and sustainability disclosures.</p>
             <ul class="tags" role="list"><li>Excel</li><li>DuPont analysis</li><li>Sensitivity analysis</li><li>FinBERT / ESG</li></ul>
           </div>
-          <a class="project-preview" href="assets/air-trend.webp" aria-label="View original figure · Air China operating performance">
+          <a class="project-preview" href="assets/air-trend.webp" aria-label="View original figure · Air China operating performance" data-caption="Original team figure · Financial scores across the three carriers (report Figure 4)">
             <img src="assets/air-trend.webp" width="953" height="480" alt="Trends in composite financial scores for the three Chinese airlines, 2022 to 2024" loading="lazy" decoding="async">
+            <span class="preview-zoom" aria-hidden="true">Zoom</span>
           </a>
         </div>
         <details>
@@ -184,12 +196,12 @@
       <time class="timeline-date" datetime="2025-11">Nov 2025</time>
       <div class="project-panel">
         <div class="project-body">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">Time series coursework · Two-person team</p>
             <h3 id="title-arma">ARMA forecasting for S&amp;P 500 returns</h3>
             <p class="project-lead">Converted 2,515 daily index observations into a log-return series and compared models over a 20-session holdout.</p>
             <ul class="tags" role="list"><li>ARMA</li><li>AIC / BIC</li><li>Holdout validation</li></ul>
-          </div>
+          </div><div class="project-snapshot"><strong>0.009122</strong><span>Holdout RMSE for the lower-order ARMA model</span></div>
         </div>
         <details>
           <summary>See the process and results</summary>
@@ -201,12 +213,12 @@
       <time class="timeline-date" datetime="2025-08">Jul–Aug 2025</time>
       <div class="project-panel">
         <div class="project-body">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">WorldQuant Challenge · Individual</p>
             <h3 id="title-worldquant">Alpha factors and portfolio backtests</h3>
             <p class="project-lead">Developed and evaluated candidate alpha factors and earned a WorldQuant Challenge Gold Level certificate.</p>
             <ul class="tags" role="list"><li>Alpha factors</li><li>Tushare</li><li>IC / IR</li><li>Portfolio backtests</li></ul>
-          </div>
+          </div><div class="project-snapshot"><strong>Gold Level</strong><span>WorldQuant Challenge individual certificate</span></div>
         </div>
         <details>
           <summary>See the process and results</summary>
@@ -218,12 +230,12 @@
       <time class="timeline-date" datetime="2025-08">Jul–Aug 2025</time>
       <div class="project-panel">
         <div class="project-body">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">Résumé project</p>
             <h3 id="title-weibo">Weibo trending-topic data collection</h3>
             <p class="project-lead">Turned dynamically rendered trending pages into structured records for analysis.</p>
             <ul class="tags" role="list"><li>Python</li><li>Selenium</li><li>BeautifulSoup</li></ul>
-          </div>
+          </div><div class="project-snapshot"><strong>Topic / Views</strong><span>Structured fields extracted from dynamic pages</span></div>
         </div>
         <details>
           <summary>See the process and results</summary>
@@ -235,14 +247,15 @@
       <time class="timeline-date" datetime="2025-04">Mar–Apr 2025</time>
       <div class="project-panel">
         <div class="project-body with-preview">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">National collegiate statistical modeling competition</p>
             <h3 id="title-traffic">Traffic forecasting with Orion</h3>
             <p class="project-lead">Tested short-term traffic forecasting on city and road-network datasets. The team earned first prize in the Beijing undergraduate division.</p>
             <ul class="tags" role="list"><li>Spatiotemporal forecasting</li><li>Dynamic graph attention</li><li>Baseline comparison</li></ul>
           </div>
-          <a class="project-preview" href="assets/traffic-en.webp" aria-label="View original figure · Traffic forecasting with Orion">
+          <a class="project-preview" href="assets/traffic-en.webp" aria-label="View original figure · Traffic forecasting with Orion" data-caption="Original competition figure · Three-scale Orion architecture">
             <img src="assets/traffic-en.webp" width="1160" height="948" alt="Orion model diagram showing recent, daily, and weekly branches feeding a fusion block" loading="lazy" decoding="async">
+            <span class="preview-zoom" aria-hidden="true">Zoom</span>
           </a>
         </div>
         <details>
@@ -266,6 +279,16 @@
       </div>
     </section>
   </main>
+  <dialog class="figure-dialog" aria-labelledby="figure-dialog-title">
+    <div class="figure-inner">
+      <div class="figure-dialog-head">
+        <h2 id="figure-dialog-title">View original figure</h2>
+        <form method="dialog"><button type="submit" autofocus>Close figure</button></form>
+      </div>
+      <div class="figure-dialog-image"></div>
+      <div class="figure-dialog-foot"><p class="dialog-caption"></p><a class="figure-source" target="_blank" rel="noopener">Open image file</a></div>
+    </div>
+  </dialog>
   <footer class="footer">
     <div class="shell footer-inner"><div><p>Get in touch</p><strong>Jiaxing Wei</strong></div>
       <div class="footer-links"><a href="mailto:2301010124@st.btbu.edu.cn">Email me</a><a href="https://github.com/jiaxing0330">GitHub</a></div>

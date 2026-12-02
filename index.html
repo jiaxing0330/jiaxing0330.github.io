@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="我做过采购数据对账、航司经营分析，也和队友一起做过交通流预测。我喜欢先弄清数据怎么算，再看看结论经不经得起比较。">
-  <meta name="theme-color" content="#f5f4ff">
+  <meta name="description" content="魏佳星，北京工商大学经济统计学本科生。学业、实习和项目作品集。">
+  <meta name="theme-color" content="#f4f6f9">
   <meta property="og:title" content="魏佳星 · 经济统计学本科生">
-  <meta property="og:description" content="我做过采购数据对账、航司经营分析，也和队友一起做过交通流预测。我喜欢先弄清数据怎么算，再看看结论经不经得起比较。">
+  <meta property="og:description" content="魏佳星，北京工商大学经济统计学本科生。学业、实习和项目作品集。">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://jiaxing0330.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://jiaxing0330.github.io/">
   <link rel="alternate" hreflang="en" href="https://jiaxing0330.github.io/en.html">
-  <link rel="stylesheet" href="portfolio.css?v=2">
-  <script src="portfolio.js?v=2" defer></script>
+  <link rel="stylesheet" href="portfolio.css?v=3">
+  <script src="portfolio.js?v=3" defer></script>
   <title>魏佳星 · 经济统计学本科生</title>
 </head>
 <body id="top">
@@ -33,7 +33,7 @@
           <h1 id="name">魏佳星</h1>
           <p class="alternate-name" lang="en">Jiaxing Wei</p>
           <h2 class="degree">经济统计学本科生</h2>
-          <p class="hero-intro">我做过采购数据对账、航司经营分析，也和队友一起做过交通流预测。我喜欢先弄清数据怎么算，再看看结论经不经得起比较。</p>
+          <ul class="hero-tags tags" aria-label="技能与方法" role="list"><li>统计建模</li><li>时间序列</li><li>数据核对</li><li>Python</li><li>R</li><li>SQL</li><li>Excel</li></ul>
           <p class="availability">预计 2027 年 6 月毕业</p>
           <div class="hero-actions"><a class="button primary" href="#experience">看看我的经历</a><a class="button secondary" href="mailto:2301010124@st.btbu.edu.cn">邮件联系</a></div>
         </div>
@@ -99,6 +99,13 @@
       <p class="position">对公业务实习生</p>
       <p class="experience-summary">参与企业走访，整理对公授信所需的经营和财务数据。</p>
       <details><summary>展开工作内容</summary><ul><li>参与中小企业实地调研与授信资料整理，用 Python 处理经营和财务数据，为对公授信分析提供支持。</li></ul></details>
+    </article>
+    <article class="experience-card" id="sinopec">
+      <p class="date">2024.07–2024.08</p>
+      <h3>中石化石油工程建设有限公司</h3>
+      <p class="position">财务部实习生</p>
+      <p class="experience-summary">做应收账款跟踪和工程项目风险分析。</p>
+      <details><summary>展开工作内容</summary><ul><li>搭建应收账款动态跟踪模型，跟踪账龄变化，并参与应收账款管理系统的自动分配功能开发。</li><li>用 SQL 构建「三线两率」风险模型，从项目进度、成本和结算等角度分析工程项目，建立五级预警，为投标策略提供数据支持。</li></ul></details>
     </article></div>
     </section>
 
@@ -106,21 +113,25 @@
       <div class="section-heading"><h2 id="work-title">项目与竞赛</h2><p>按时间从近到远</p></div>
       <div class="filter-bar" hidden>
         <div class="filter-buttons" role="group" aria-label="按项目类型筛选"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="coursework" aria-pressed="false">课程</button><button type="button" data-filter="competition" aria-pressed="false">竞赛</button><button type="button" data-filter="personal" aria-pressed="false">个人项目</button></div>
-        <p id="project-count" class="project-count" aria-live="polite" data-format="显示 {count} 个项目"></p>
+        <div class="project-display">
+          <p id="project-count" class="project-count" aria-live="polite" data-format="显示 {count} 个项目"></p>
+          <div class="view-buttons" role="group" aria-label="项目浏览方式"><button type="button" data-view="gallery" aria-pressed="true">展板</button><button type="button" data-view="timeline" aria-pressed="false">时间线</button></div>
+        </div>
       </div>
       <div class="project-timeline">
     <article class="project" id="lunar" data-category="competition" aria-labelledby="title-lunar">
       <time class="timeline-date" datetime="2026-02">2026.02</time>
       <div class="project-panel">
         <div class="project-body with-preview">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">2026 MCM/ICM · Problem B</p>
             <h3 id="title-lunar">月球基地混合物流优化</h3>
             <p class="project-lead">比较太空电梯、火箭和混合运输，在成本、工期、环境影响和供水可靠性间做取舍。团队获 Honorable Mention。</p>
             <ul class="tags" role="list"><li>多目标优化</li><li>NSGA-II</li><li>Monte Carlo</li><li>CVaR</li></ul>
           </div>
-          <a class="project-preview" href="assets/lunar-framework.webp" aria-label="查看原图 · 月球基地混合物流优化">
+          <a class="project-preview" href="assets/lunar-framework.webp" aria-label="查看原图 · 月球基地混合物流优化" data-caption="竞赛论文原图 · 建设期、维系期与情景分析框架">
             <img src="assets/lunar-framework.webp" width="1339" height="653" alt="月球物流竞赛论文中从运输子模型到阶段优化和情景分析的框架" loading="lazy" decoding="async">
+            <span class="preview-zoom" aria-hidden="true">放大</span>
           </a>
         </div>
         <details>
@@ -133,14 +144,15 @@
       <time class="timeline-date" datetime="2025-12">2025.12</time>
       <div class="project-panel">
         <div class="project-body with-preview">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">Excel 课程团队项目</p>
             <h3 id="title-air-china">中国国航经营与竞争力分析</h3>
             <p class="project-lead">将国航与东航、南航放在同一指标口径下，比较三家公司的财务表现、投资者论坛情绪与可持续发展表现。</p>
             <ul class="tags" role="list"><li>Excel</li><li>杜邦分析</li><li>权重敏感性</li><li>FinBERT / ESG</li></ul>
           </div>
-          <a class="project-preview" href="assets/air-trend.webp" aria-label="查看原图 · 中国国航经营与竞争力分析">
+          <a class="project-preview" href="assets/air-trend.webp" aria-label="查看原图 · 中国国航经营与竞争力分析" data-caption="课程报告原图 · 三家航司财务综合得分走势（报告图 4）">
             <img src="assets/air-trend.webp" width="953" height="480" alt="国航、东航与南航 2022 至 2024 年财务综合得分趋势" loading="lazy" decoding="async">
+            <span class="preview-zoom" aria-hidden="true">放大</span>
           </a>
         </div>
         <details>
@@ -184,12 +196,12 @@
       <time class="timeline-date" datetime="2025-11">2025.11</time>
       <div class="project-panel">
         <div class="project-body">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">时间序列分析 · 双人课程项目</p>
             <h3 id="title-arma">标普 500 日收益率的 ARMA 预测</h3>
             <p class="project-lead">用 2,515 个交易日的指数数据，从价格变换为对数收益率，再用最后 20 个交易日比较预测。</p>
             <ul class="tags" role="list"><li>ARMA</li><li>AIC / BIC</li><li>样本外验证</li></ul>
-          </div>
+          </div><div class="project-snapshot"><strong>0.009122</strong><span>样本外 RMSE（低阶 ARMA）</span></div>
         </div>
         <details>
           <summary>查看过程与结果</summary>
@@ -201,12 +213,12 @@
       <time class="timeline-date" datetime="2025-08">2025.07–08</time>
       <div class="project-panel">
         <div class="project-body">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">WorldQuant Challenge · 个人项目</p>
             <h3 id="title-worldquant">量化因子与分层回测</h3>
             <p class="project-lead">构造和比较 Alpha 因子，获得 WorldQuant Challenge Gold Level 证书。</p>
             <ul class="tags" role="list"><li>Alpha 因子</li><li>Tushare</li><li>IC / IR</li><li>分层回测</li></ul>
-          </div>
+          </div><div class="project-snapshot"><strong>Gold Level</strong><span>WorldQuant Challenge 个人认证</span></div>
         </div>
         <details>
           <summary>查看过程与结果</summary>
@@ -218,12 +230,12 @@
       <time class="timeline-date" datetime="2025-08">2025.07–08</time>
       <div class="project-panel">
         <div class="project-body">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">简历项目</p>
             <h3 id="title-weibo">微博热搜数据采集</h3>
             <p class="project-lead">将动态网页上的热搜词和热度等信息整理成结构化记录。</p>
             <ul class="tags" role="list"><li>Python</li><li>Selenium</li><li>BeautifulSoup</li></ul>
-          </div>
+          </div><div class="project-snapshot"><strong>热词 / 阅读量</strong><span>从动态网页提取结构化字段</span></div>
         </div>
         <details>
           <summary>查看过程与结果</summary>
@@ -235,14 +247,15 @@
       <time class="timeline-date" datetime="2025-04">2025.03–04</time>
       <div class="project-panel">
         <div class="project-body with-preview">
-          <div>
+          <div class="project-copy">
             <p class="project-meta">全国大学生统计建模大赛</p>
             <h3 id="title-traffic">Orion 交通流量预测</h3>
             <p class="project-lead">用多个城市和路网数据检验短期交通流预测模型，团队获北京赛区本科生组一等奖。</p>
             <ul class="tags" role="list"><li>时空预测</li><li>动态图注意力</li><li>基线对比</li></ul>
           </div>
-          <a class="project-preview" href="assets/traffic-zh.webp" aria-label="查看原图 · Orion 交通流量预测">
+          <a class="project-preview" href="assets/traffic-zh.webp" aria-label="查看原图 · Orion 交通流量预测" data-caption="竞赛原图 · Orion 三尺度时空建模流程">
             <img src="assets/traffic-zh.webp" width="1160" height="926" alt="Orion 交通流预测架构，近期、日周期和周周期分支进入融合模块" loading="lazy" decoding="async">
+            <span class="preview-zoom" aria-hidden="true">放大</span>
           </a>
         </div>
         <details>
@@ -266,6 +279,16 @@
       </div>
     </section>
   </main>
+  <dialog class="figure-dialog" aria-labelledby="figure-dialog-title">
+    <div class="figure-inner">
+      <div class="figure-dialog-head">
+        <h2 id="figure-dialog-title">查看原图</h2>
+        <form method="dialog"><button type="submit" autofocus>关闭原图</button></form>
+      </div>
+      <div class="figure-dialog-image"></div>
+      <div class="figure-dialog-foot"><p class="dialog-caption"></p><a class="figure-source" target="_blank" rel="noopener">打开原图文件</a></div>
+    </div>
+  </dialog>
   <footer class="footer">
     <div class="shell footer-inner"><div><p>联系</p><strong>魏佳星</strong></div>
       <div class="footer-links"><a href="mailto:2301010124@st.btbu.edu.cn">邮件联系</a><a href="https://github.com/jiaxing0330">GitHub</a></div>
